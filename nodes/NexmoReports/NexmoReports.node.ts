@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NexmoReports implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nexmo-reports',
+		displayName: 'Nexmo Reports',
 		name: 'N8nDevNexmoReports',
 		icon: { light: 'file:./nexmo-reports.svg', dark: 'file:./nexmo-reports.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Reports API enables you to request a report of activity for your Vonage account',
-		defaults: { name: 'nexmo-reports' },
+		defaults: { name: 'Nexmo Reports' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

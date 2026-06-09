@@ -53,9 +53,17 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get list reports, Post create an asynchronous report, Get load records synchronously, Delete cancel the execution of a report, Get status of report, Get report data |
+<details>
+<summary><b>Default</b> (6 operations)</summary>
+
+- Get List reports
+- Post Create an asynchronous report
+- Get Load records synchronously
+- Delete Cancel the execution of a report
+- Get status of report
+- Get report data
+
+</details>
 
 ---
 

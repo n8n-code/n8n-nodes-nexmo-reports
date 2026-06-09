@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-nexmo-reports",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Reports API enables you to request a report of activity for your Vonage account",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-nexmo-reports",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "nexmo-reports"

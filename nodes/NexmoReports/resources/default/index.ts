@@ -109,7 +109,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Account Id",
+			"displayName": "Account ID",
 			"name": "account_id",
 			"required": true,
 			"description": "The account for which the list of reports will be queried.",
@@ -315,7 +315,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Account Id",
+			"displayName": "Account ID",
 			"name": "account_id",
 			"required": true,
 			"description": "The account for which the list of reports will be queried.",
@@ -448,7 +448,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"description": "The UUID of the message or call to be searched for. You can specify a comma-separated list of UUIDs. If UUIDs are not found they are listed in the response in the `ids_not_found` field.\n\nIf you specify `id`, you must not specify `status`, `date_start` or `date_end`.\n",
 			"default": "aaaaaaaa-bbbb-cccc-dddd-0123456789ab",
@@ -696,7 +696,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Report Id",
+			"displayName": "Report ID",
 			"name": "report_id",
 			"required": true,
 			"description": "UUID of the report",
@@ -758,7 +758,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Report Id",
+			"displayName": "Report ID",
 			"name": "report_id",
 			"required": true,
 			"description": "UUID of the report request (`request_id` in response).",
@@ -820,7 +820,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "File Id",
+			"displayName": "File ID",
 			"name": "file_id",
 			"required": true,
 			"description": "UUID of the file.",
